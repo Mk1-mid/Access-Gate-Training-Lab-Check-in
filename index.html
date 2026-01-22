@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Page</title>
+    <link rel="stylesheet" href="styless.css">
+</head> 
+<body>
+    <main>
+    <h1>Access Gate Training Lab Check-in</h1>
+    <form id="sampleForm">
+        <label for="fullName">Full Name:</label>
+        <input type="text" id="fullName" name="fullName" required>
+        <br><br>
+        
+        <label for="age">Age:</label>
+        <input type="text" id="age" name="age" required>
+        <br><br>
+        
+        <label for="role">Enter your role:</label>
+        <select id="role" name="role" required>
+            <option value="">-- Select a role --</option>
+            <option value="coder">Coder</option>
+            <option value="tutor">Tutor</option>
+            <option value="visitor">Visitor</option>
+        </select>
+        <br><br>
+        
+        <label for="rules">Do you accept the lab rules?</label>
+        <span>
+            <label><input type="radio" name="rules" value="yes"> Yes</label>
+            <label><input type="radio" name="rules" value="no"> No</label>
+        </span>
+        
+        <label for="hour">Enter the hour available (1-12):</label>
+        <input type="text" id="hour" name="hour" min="1" max="12" required>
+        <br><br>
+        
+        <input type="submit" value="Submit" onclick="validaccess()">
+</main>
+<script src="script.js"></script>
+</body>
+
+</html>
